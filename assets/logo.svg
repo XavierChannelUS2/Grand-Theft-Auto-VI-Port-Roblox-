@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#ffcf8a"/><stop offset=".48" stop-color="#f46b9a"/><stop offset="1" stop-color="#7546a7"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="900" height="900" rx="48" fill="#171632"/>
+<circle cx="450" cy="350" r="225" fill="url(#g)" opacity=".95"/>
+<path d="M120 610h660M160 650h580M205 690h490" stroke="#ffb6a4" stroke-width="12" opacity=".8"/>
+<g fill="#171632"><path d="M0 575h140v-95h70v95h70v-140h65v140h85v-75h70v75h80v-120h70v120h150v325H0Z"/></g>
+<text x="450" y="310" text-anchor="middle" fill="#fff9f3" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="86" letter-spacing="-3">GTA</text>
+<text x="450" y="405" text-anchor="middle" fill="#fff9f3" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="150">VI</text>
+<text x="450" y="770" text-anchor="middle" fill="#ffd9c6" font-family="Arial,Helvetica,sans-serif" font-size="42" letter-spacing="12">ROBLOX PROJECT</text>
+<text x="450" y="825" text-anchor="middle" fill="#c6b8e8" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="5">UNOFFICIAL FAN-MADE</text>
+</svg>
