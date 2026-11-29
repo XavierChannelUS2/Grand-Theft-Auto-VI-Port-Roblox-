@@ -1,7 +1,7 @@
 # Grand Theft Auto VI | Roblox | PPSA01547
 
 <p align="center">
-  <img src="assets/logo.svg" alt="GTA VI Roblox fan project logo" width="260">
+  <img src="LOGO%20GTA%206.webp" alt="GTA VI Roblox fan project logo" width="260">
 </p>
 
 <p align="center">
