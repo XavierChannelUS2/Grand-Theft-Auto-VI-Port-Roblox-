@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#24154d"/><stop offset=".48" stop-color="#a62c79"/><stop offset="1" stop-color="#ff986b"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff1a8"/><stop offset="1" stop-color="#ffb36b"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#273c70"/><stop offset="1" stop-color="#101a3b"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1500" height="500" fill="url(#sky)"/>
+<circle cx="1110" cy="205" r="115" fill="url(#sun)" opacity=".92" filter="url(#glow)"/>
+<path d="M0 315 L0 260 90 260 90 220 150 220 150 280 215 280 215 190 275 190 275 270 340 270 340 230 410 230 410 290 480 290 480 215 550 215 550 275 630 275 630 245 700 245 700 300 790 300 790 220 860 220 860 280 930 280 930 240 1010 240 1010 295 1090 295 1090 255 1160 255 1160 300 1250 300 1250 235 1320 235 1320 285 1390 285 1390 250 1500 250 1500 500 0 500Z" fill="#28254e" opacity=".9"/>
+<path d="M0 330 Q250 305 500 330 T1000 330 T1500 320 V500 H0Z" fill="url(#water)"/>
+<g opacity=".32" stroke="#ffb77d" stroke-width="3"><path d="M850 350h520M900 370h440M760 395h650M980 425h350M850 455h520"/></g>
+<path d="M0 500 Q100 390 220 360 Q160 410 150 500Z" fill="#111a35"/>
+<path d="M150 500 Q220 390 300 350 Q260 430 260 500Z" fill="#111a35"/>
+<g fill="none" stroke="#10172f" stroke-width="13" stroke-linecap="round">
+ <path d="M1320 500 Q1305 330 1335 145"/>
+ <path d="M1335 150 Q1260 70 1180 105 Q1260 110 1335 150 Q1300 55 1350 35 Q1340 95 1335 150 Q1400 55 1460 70 Q1400 115 1335 150 Q1450 135 1490 190 Q1410 165 1335 150"/>
+</g>
+<text x="85" y="112" fill="#fff4e8" font-family="Arial,Helvetica,sans-serif" font-size="26" letter-spacing="9">A ROBLOX FAN PROJECT</text>
+<text x="82" y="190" fill="#fff8f1" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="68" letter-spacing="2">GRAND THEFT AUTO VI</text>
+<text x="88" y="240" fill="#ffe2ce" font-family="Arial,Helvetica,sans-serif" font-size="24" letter-spacing="8">VICE CITY • REIMAGINED IN ROBLOX</text>
+<path d="M88 270h470" stroke="#ffcb9b" stroke-width="4"/>
+<text x="88" y="310" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="4">PPSA01547  /  INDEPENDENT FAN-MADE PROJECT</text>
+</svg>
