@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="Grand Theft Auto VI Roblox project banner" width="100%">
+  <img src="BANNER.webp" alt="Grand Theft Auto VI Roblox project banner" width="100%">
 </p>
 
 An unofficial Roblox fan project inspired by **Grand Theft Auto VI**.
