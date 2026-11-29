@@ -10,6 +10,10 @@
 
 An unofficial Roblox fan project inspired by **Grand Theft Auto VI**.
 
+<p align="center">
+  <img src="assets/palm-trees.svg" alt="Neon Vice City palm trees and sunset artwork" width="100%">
+</p>
+
 ## Vice City
 
 <p align="center">
@@ -20,6 +24,10 @@ An unofficial Roblox fan project inspired by **Grand Theft Auto VI**.
 
 This project is an attempt to recreate and reinterpret parts of the Grand Theft Auto VI experience within Roblox. It is a fan-made project and is not an official port of the original game.
 
+<p align="center">
+  <img src="assets/neon-divider.svg" alt="Neon palm-inspired decorative divider" width="90%">
+</p>
+
 ## Project Goals
 
 - Build a Roblox experience inspired by the world and atmosphere of GTA VI.
@@ -27,6 +35,10 @@ This project is an attempt to recreate and reinterpret parts of the Grand Theft 
 - Develop and improve the project over time.
 
 These are project goals; features should only be marked as complete once they are implemented and tested.
+
+<p align="center">
+  <img src="assets/neon-divider.svg" alt="" width="90%">
+</p>
 
 ## Development
 
