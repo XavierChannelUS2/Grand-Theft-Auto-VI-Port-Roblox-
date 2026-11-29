@@ -1,6 +1,20 @@
 # Grand Theft Auto VI | Roblox | PPSA01547
 
+<p align="center">
+  <img src="assets/logo.svg" alt="GTA VI Roblox fan project logo" width="260">
+</p>
+
+<p align="center">
+  <img src="assets/banner.svg" alt="Grand Theft Auto VI Roblox project banner" width="100%">
+</p>
+
 An unofficial Roblox fan project inspired by **Grand Theft Auto VI**.
+
+## Vice City
+
+<p align="center">
+  <img src="assets/vice-city-deco.svg" alt="Vice City sunset and palm tree decorative artwork" width="100%">
+</p>
 
 ## About
 
@@ -21,4 +35,3 @@ The project is being developed for Roblox. More development details, screenshots
 ## Disclaimer
 
 Grand Theft Auto VI and related names and intellectual property belong to Rockstar Games and Take-Two Interactive. This project is an independent fan-made creation and is not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive.
-
